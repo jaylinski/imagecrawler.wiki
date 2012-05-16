@@ -1,1 +1,3 @@
-Welcome to the imagecrawler wiki!
+Welcome to the ImageCrawler wiki!
+
+Updates will follow.
