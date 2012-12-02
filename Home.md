@@ -1,5 +1,5 @@
-ImageCrawler is a front-end toolkit for asynchronously pulling images from websites.   
-The tool is built with PHP and jQuery.
+ImageCrawler is a toolkit for asynchronously pulling images from websites.   
+It's built with PHP and jQuery.
 
 * [Changelog](wiki/Changelog)
 * [FAQ](wiki/FAQ)
