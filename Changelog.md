@@ -4,7 +4,7 @@
 ------------------
 
 * First official release
-* Improved config.php
+* Improved `config.php`
 * Introduced a CC-License
 * Added versioning information
 
