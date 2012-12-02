@@ -1,3 +1,4 @@
+Tested Browsers:
 {| class="wikitable"
 |-
 ! OS !! Browser !! BROWSER VERSION !! SUPPORTED
