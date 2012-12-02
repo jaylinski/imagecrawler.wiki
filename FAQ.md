@@ -1,11 +1,11 @@
 Frequently Asked Questions
 
-## User story 1
 
-**I want to download pictures from a Apache directory listing.**
+**How do I download pictures from an Apache directory listing?**
 
-* Insert URL: `http://www.example.com/files/`
+* Insert your URL: `http://www.example.com/files/`
 * Insert Selector: `a`
 * Insert Attribute: `href`
 * Press `START DOWNLOAD`
+* Wait for the download to finish
 * Check out images in your `_images` folder
