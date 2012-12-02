@@ -1,9 +1,12 @@
+  
+
 1.0.2 (02.12.2012)
 ------------------
 
 * First official release
 * Improved config.php
 * Introduced a CC-License
+* Added versioning information
 
 0.52 (16.11.2012)
 -----------------
