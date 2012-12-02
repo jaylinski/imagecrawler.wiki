@@ -1,0 +1,10 @@
+{| class="wikitable"
+|-
+! OS !! Browser !! BROWSER VERSION !! SUPPORTED
+|-
+| Windows || Internet Explorer || 9 || ✓ 
+|-
+| Windows || Firefox || 18 || ✓ 
+|-
+| Windows || Google Chrome || 23 || ✓ 
+|}
