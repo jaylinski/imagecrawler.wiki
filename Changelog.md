@@ -1,4 +1,4 @@
-#1.0.2 (02.12.2012)
+# 1.0.2 (02.12.2012)
 
 * First official release
 * Improved config.php
