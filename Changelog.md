@@ -1,4 +1,4 @@
-Changelogs for ImageCrawler since version 0.52.
+ImageCrawler changelogs since version 0.52.
 
 1.0.2 (02.12.2012)
 ------------------
