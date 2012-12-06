@@ -1,5 +1,13 @@
 ImageCrawler changelogs since version 0.52.
 
+1.0.3 (06.12.2012)
+------------------
+
+* Improved error handling: images that can't be loaded are now skipped, the download continues
+* Improved URL and imagepath handling
+* cURL path now gets used for image saving (important for `CURLOPT_FOLLOWLOCATION`)
+* Prettified some code parts
+
 1.0.2 (02.12.2012)
 ------------------
 
