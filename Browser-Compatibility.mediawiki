@@ -1,4 +1,4 @@
-Tested Browsers:
+ImageCrawler uses CSS3 features. Tested Browsers:
 {| class="wikitable"
 |-
 ! OS !! Browser !! BROWSER VERSION !! SUPPORTED
