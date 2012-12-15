@@ -6,8 +6,9 @@ ImageCrawler changelogs since version 0.52.
 
 * Fixed bug [#6](https://github.com/jaylinski/imagecrawler/issues/6) where images with mutations could not be loaded
 * Improved HTTP status code handling ([#5](https://github.com/jaylinski/imagecrawler/issues/5))
-* Prettified and optimized some code parts
 * Added appropriate license (MIT with extra conditions)
+* Prettified and optimized some code parts
+* Updated jQuery to 1.8.3
 
 1.0.3 (06.12.2012)
 ------------------
