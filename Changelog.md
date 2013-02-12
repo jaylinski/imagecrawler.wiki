@@ -1,6 +1,11 @@
 ImageCrawler changelogs since version 0.52.
 
 
+1.0.5 (12.02.2013)
+------------------
+
+* Added cURL setting CURLOPT_REDIR_PROTOCOLS in `system/config.php` to prevent a libcurl SASL buffer overflow vulnerability.<br/>Security Advisory: http://curl.haxx.se/docs/adv_20130206.html
+
 1.0.4 (15.12.2012)
 ------------------
 
