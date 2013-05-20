@@ -3,7 +3,7 @@ ImageCrawler uses CSS3 features. Tested browsers:
 |-
 ! OS !! BROWSER !! BROWSER VERSION !! SUPPORTED
 |-
-| Windows || Internet Explorer || 9 || ✓ 
+| Windows || Internet Explorer || 10 || ✓ 
 |-
 | Windows || Firefox || 21 || ✓ 
 |-
