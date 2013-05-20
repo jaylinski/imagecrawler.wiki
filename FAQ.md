@@ -13,6 +13,7 @@ Frequently Asked Questions
 
 **How do I download pictures from a XML file?**
 
+* Make sure you deactivated the options `USEALLOWEDTAGS` and `USETIDY` in `system/config.php`
 * Insert your URL: `http://www.example.com/files/data.xml`
 * Insert Selector: `xmlTag`
 * Insert Attribute or leave it blank to select the tag-content
