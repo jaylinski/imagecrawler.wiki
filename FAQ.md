@@ -11,7 +11,7 @@ Frequently Asked Questions
 * Check out images in your `_images` folder
 
 
-**How do I download pictures from a XML file?**
+**How do I download pictures from an XML file?**
 
 * Make sure you deactivated the options `USEALLOWEDTAGS` and `USETIDY` in `system/config.php`
 * Insert your URL: `http://www.example.com/files/data.xml`
