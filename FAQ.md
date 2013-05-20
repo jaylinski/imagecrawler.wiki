@@ -11,6 +11,17 @@ Frequently Asked Questions
 * Check out images in your `_images` folder
 
 
+**How do I download pictures from a XML file?**
+
+* Insert your URL: `http://www.example.com/files/data.xml`
+* Insert Selector: `xmlTag`
+* Insert Attribute or leave it blank to select the tag-content
+* Click on gear icon to display extended options. You can insert a custom image path.
+* Press `START DOWNLOAD`
+* Wait for the download to finish
+* Check out images in your `_images` folder
+
+
 **Why couldn't my URL be compiled?**
 
 * Mutations are not allowed in URLs (https://bugs.php.net/bug.php?id=48758)
