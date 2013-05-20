@@ -1,5 +1,12 @@
 ImageCrawler changelogs since version 0.52.
 
+1.1.0 (20.05.2013)
+------------------
+
+* XML files are now supported
+* `strip_tags()` function can now be skipped in `config.php` with option `USEALLOWEDTAGS` (needed when downloading images from xml file)
+* Added extended options section to top user interface (can be toggled with gear icon)
+* Added option for a custom download URL to extended options
 
 1.0.5 (12.02.2013)
 ------------------
