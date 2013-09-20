@@ -15,8 +15,8 @@ Frequently Asked Questions
 
 * Make sure you deactivated the options `USEALLOWEDTAGS` and `USETIDY` in `system/config.php`
 * Insert your URL: `http://www.example.com/files/data.xml`
-* Insert Selector: `xmlTag`
-* Insert Attribute or leave it blank to select the tag-content
+* Insert selector: `xmlTag`
+* Insert attribute or leave it blank to select the tag-content
 * Click on gear icon to display extended options. You can insert a custom image path.
 * Press `START DOWNLOAD`
 * Wait for the download to finish
