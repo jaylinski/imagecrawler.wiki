@@ -3,6 +3,11 @@ ImageCrawler changelogs since version 0.52.
 1.1.1 (25.05.2013)
 ------------------
 
+* Fixed indentation in css
+
+1.1.1 (25.05.2013)
+------------------
+
 * Fixed bug where skipped images would corrupt progress bar
 
 1.1.0 (20.05.2013)
