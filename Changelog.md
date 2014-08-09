@@ -1,6 +1,6 @@
 ImageCrawler changelogs since version 0.52.
 
-1.1.1 (25.05.2013)
+1.1.2 (09.08.2014)
 ------------------
 
 * Fixed indentation in css
