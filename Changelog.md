@@ -1,5 +1,13 @@
 ImageCrawler changelogs since version 0.52.
 
+1.1.3 (09.01.2016)
+------------------
+
+* Updated PHP extension requirements
+* Improved `readme.md`
+* Fixed preg_replace warning in `utils.php`
+* Tidied `.gitignore`
+
 1.1.2 (09.08.2014)
 ------------------
 
