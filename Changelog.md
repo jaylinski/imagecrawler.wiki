@@ -1,5 +1,11 @@
 ImageCrawler changelogs since version 0.52.
 
+1.1.4 (30.07.2017)
+------------------
+
+* Improved error handling
+* Updated default URL
+
 1.1.3 (09.01.2016)
 ------------------
 
